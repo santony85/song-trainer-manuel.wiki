@@ -29,8 +29,7 @@ flowchart TD
   C --> D["L'ajouter au morceau"]
   P["Générateur Progression"] --> D
   D --> E["Jouer avec basse, batterie et piano"]
-  E --> F["Improviser avec la gamme"]
-  E --> G["Exporter en WAV ou MIDI"]
+  E --> F["Improviser ou exporter"]
 ```
 
 ## Ce que fait l'application
