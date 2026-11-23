@@ -23,7 +23,7 @@ Tout repose sur trois notions :
 3. **Un morceau** : une suite de mesures, chacune copiée d'un motif.
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Choisir un accord"] --> B["Dessiner ou insérer un rythme"]
   B --> C["Enregistrer le motif"]
   C --> D["L'ajouter au morceau"]
