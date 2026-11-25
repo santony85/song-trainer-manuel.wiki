@@ -19,11 +19,11 @@ C'est normal : il règle l'écoute de la fenêtre Progression. Dans le morceau, 
 **J'ai modifié un motif, mais le morceau n'a pas changé.**
 Les mesures sont des copies. Double-clique sur la mesure à changer, modifie-la, puis clique sur ✓.
 
-**J'ai cliqué sur Modifier puis sur la disquette, et j'ai deux motifs.**
-La disquette crée toujours un nouveau motif. Supprime l'ancien s'il ne sert plus.
+**Comment garder l'ancien motif quand j'en modifie un ?**
+Le ✓ remplace le motif. Clique d'abord sur **Dupliquer**, ou sur la **×** du badge pour enregistrer un nouveau motif.
 
 **La disquette est devenue un ✓.**
-Tu modifies une mesure du morceau, indiquée par le badge **Mesure n**. Clique sur la × du badge pour revenir aux motifs.
+Tu modifies une mesure ou un motif, indiqué par le badge **Mesure n** ou **Motif n**. Clique sur la × du badge pour créer de nouveau des motifs.
 
 **J'ai perdu ma grille en fermant l'application.**
 La grille en cours n'est gardée qu'après un clic sur la disquette ou sur ✓.

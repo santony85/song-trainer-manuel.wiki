@@ -53,6 +53,14 @@ Tu peux avoir **jusqu'à un accord par temps**, donc 4 en 4/4 et 3 en 3/4. La pa
 
 En **3/4**, la mesure a 12 colonnes au lieu de 16. Les notes et les accords au-delà sont retirés. Un morceau peut mélanger des mesures à 3 et à 4 temps.
 
+Si le morceau n'est pas dans la mesure choisie, l'application demande ce qu'il faut changer :
+
+- **Tout le morceau, en gardant toutes les notes** : seules les barres de mesure bougent. C'est le bon choix pour un MIDI importé dans la mauvaise mesure ;
+- **Chaque mesure, sans son 4e temps** (ou **avec un temps de silence en plus**) : le nombre de mesures ne change pas ;
+- **Seulement le motif en cours** : le morceau reste comme il est.
+
+Quand tu modifies une mesure du morceau, seule cette mesure change.
+
 ## Remplir la grille d'un coup
 
 **Insérer** propose 27 arpèges et rythmes : voir [Arpèges et rythmes](Arpèges-et-rythmes).
@@ -69,7 +77,7 @@ En **3/4**, la mesure a 12 colonnes au lieu de 16. Les notes et les accords au-d
 2. Choisis l'**instrument**.
 3. Clique sur la **disquette**.
 
-> La grille en cours n'est **pas** gardée tant que tu n'as pas cliqué sur la disquette (ou sur ✓ pour une mesure du morceau).
+> La grille en cours n'est **pas** gardée tant que tu n'as pas cliqué sur la disquette (ou sur ✓ pour un motif ou une mesure en cours de modification).
 
 ## La liste des motifs
 
@@ -80,7 +88,7 @@ En **3/4**, la mesure a 12 colonnes au lieu de 16. Les notes et les accords au-d
 3. **Dupliquer** : crée une copie juste en dessous, pratique pour une variante.
 4. **Supprimer** : le retire de la liste, après confirmation.
 
-Après **Modifier**, la disquette crée un **nouveau motif** : l'ancien reste dans la liste.
+Après **Modifier**, le badge **Motif 3** rappelle ce que tu modifies et la disquette devient **✓** : un clic **remplace** le motif. La **×** du badge arrête la modification : la disquette crée alors un nouveau motif. Pour garder l'ancien, utilise d'abord **Dupliquer**.
 
 Les mesures du morceau sont des **copies**. Modifier ou supprimer un motif ne change pas les mesures déjà ajoutées.
 

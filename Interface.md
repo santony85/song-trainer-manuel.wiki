@@ -25,7 +25,7 @@ L'écran se lit en deux moitiés : **le morceau en haut**, **l'éditeur de motif
 | N° | Bouton | Rôle |
 |---|---|---|
 | 1 | **Mesures** | nombre de mesures sur lequel le morceau tourne ([détails](Boucle-et-timeline)) |
-| 2 | **Instrument** | instrument du motif en cours d'édition |
+| 2 | **Instrument** | instrument du morceau ou du motif en cours d'édition |
 | 3 | **Progression** | ouvre le générateur d'accords ([détails](Progression)) |
 | 4 | **Gamme** | affiche la gamme de l'accord joué ([détails](Gammes)) |
 | 5 | **Basse / Batterie / Piano** | allume ou éteint l'accompagnement ([détails](Accompagnement)) |
@@ -44,7 +44,7 @@ L'écran se lit en deux moitiés : **le morceau en haut**, **l'éditeur de motif
 | 1 | **▶ / ⏸** | joue le motif en boucle |
 | 2 | **■** | arrêt |
 | 3 | **⏮** | retour au début du motif |
-| 4 | **4/4 – 3/4** | nombre de temps de la mesure |
+| 4 | **4/4 – 3/4** | nombre de temps du motif en cours, ou de tout le morceau |
 | 5 | **Accord** | joue l'accord d'un coup |
 | 6 | **Arpège** | joue l'accord corde par corde, du grave à l'aigu |
 

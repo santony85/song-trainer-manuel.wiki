@@ -64,6 +64,8 @@ Clique sur **Instrument**, dans la barre du morceau. Un clic choisit l'instrumen
 
 ![La liste des instruments](images/instruments.png)
 
+En haut de la liste, **Tout le morceau** change l'instrument de toutes les mesures et de tous les motifs, même pendant la lecture ; **Motif en cours** ne change que le motif en cours d'édition.
+
 L'instrument est enregistré **avec chaque motif** : un morceau peut en mélanger plusieurs. Les noms sont ceux de la norme General MIDI, en anglais. Pour la guitare :
 
 | Instrument | Son |
