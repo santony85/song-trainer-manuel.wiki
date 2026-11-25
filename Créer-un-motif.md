@@ -90,7 +90,7 @@ Quand tu modifies une mesure du morceau, seule cette mesure change.
 
 Après **Modifier**, le badge **Motif 3** rappelle ce que tu modifies et la disquette devient **✓** : un clic **remplace** le motif. La **×** du badge arrête la modification : la disquette crée alors un nouveau motif. Pour garder l'ancien, utilise d'abord **Dupliquer**.
 
-Les mesures du morceau sont des **copies**. Modifier ou supprimer un motif ne change pas les mesures déjà ajoutées.
+**✓** remplace aussi les mesures du morceau **identiques à ce motif**. Une mesure que tu as modifiée à part garde tes changements. Supprimer un motif ne retire pas ses mesures du morceau.
 
 ---
 Suite : [Arpèges et rythmes](Arpèges-et-rythmes) · [Construire un morceau](Construire-un-morceau)

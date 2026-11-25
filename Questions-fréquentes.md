@@ -16,8 +16,8 @@ C'est normal : il règle l'écoute de la fenêtre Progression. Dans le morceau, 
 
 ## Les motifs et le morceau
 
-**J'ai modifié un motif, mais le morceau n'a pas changé.**
-Les mesures sont des copies. Double-clique sur la mesure à changer, modifie-la, puis clique sur ✓.
+**J'ai modifié un motif, mais une mesure du morceau n'a pas changé.**
+✓ remplace les mesures identiques au motif. Une mesure déjà différente, parce que tu l'as modifiée ou qu'elle a plusieurs accords, ne change pas : double-clique dessus, modifie-la, puis clique sur ✓.
 
 **Comment garder l'ancien motif quand j'en modifie un ?**
 Le ✓ remplace le motif. Clique d'abord sur **Dupliquer**, ou sur la **×** du badge pour enregistrer un nouveau motif.
